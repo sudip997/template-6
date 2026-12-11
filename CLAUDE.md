@@ -25,7 +25,7 @@ The visual direction should feel technical, developer-centric, trustworthy and m
 - Surface: `#FFFFFF`
 - Foreground: `#171717`
 - Border: `#E5E5E0`
-- Muted: `#737373`
+- Muted: `#6B6B6B`
 
 ### Dark Theme
 - Background: `#101010`
@@ -34,11 +34,19 @@ The visual direction should feel technical, developer-centric, trustworthy and m
 - Border: `#303030`
 - Muted: `#A3A3A3`
 
+### Additional Tokens
+| Token | Light | Dark | Use |
+| --- | --- | --- | --- |
+| `highlight` | `#7A5D00` | `#FFD600` | Accent-colored text and thin icons |
+| `destructive` | `#C81E1E` | `#FF6B6B` | Critical severity, failures |
+| `warning` | `#B34700` | `#FF9A3D` | High severity, warnings |
+| `success` | `#157038` | `#4ADE80` | Passed, resolved, healthy |
+
 ### Color Guidelines
 - Use yellow for primary buttons, highlights, active states and important icons.
 - Maintain dark text on yellow buttons in both themes.
 - Avoid excessive yellow backgrounds.
-- Do not introduce additional brand accent colors.
+- Do not introduce additional brand accent colors. Status colors are only for security states.
 - Maintain accessible contrast in both themes.
 
 ## 3. Typography
