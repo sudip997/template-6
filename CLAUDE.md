@@ -40,7 +40,6 @@ The visual direction should feel technical, developer-centric, trustworthy and m
 - Muted: `#A3A3A3`
 
 ### Additional Tokens
-<<<<<<< HEAD
 
 | Token         | Light     | Dark      | Use                                |
 | ------------- | --------- | --------- | ---------------------------------- |
@@ -48,14 +47,6 @@ The visual direction should feel technical, developer-centric, trustworthy and m
 | `destructive` | `#C81E1E` | `#FF6B6B` | Critical severity, failures        |
 | `warning`     | `#B34700` | `#FF9A3D` | High severity, warnings            |
 | `success`     | `#157038` | `#4ADE80` | Passed, resolved, healthy          |
-=======
-| Token | Light | Dark | Use |
-| --- | --- | --- | --- |
-| `highlight` | `#7A5D00` | `#FFD600` | Accent-colored text and thin icons |
-| `destructive` | `#C81E1E` | `#FF6B6B` | Critical severity, failures |
-| `warning` | `#B34700` | `#FF9A3D` | High severity, warnings |
-| `success` | `#157038` | `#4ADE80` | Passed, resolved, healthy |
->>>>>>> 3d09d26da403a3a0741af39b292fc2ba294507fa
 
 ### Color Guidelines
 
