@@ -6,9 +6,9 @@ export const hero = {
     highlight: "it finds you.",
   },
   description:
-    "Wardline scans your cloud and code, ranks what is actually exploitable, and shows the exact change that fixes it.",
+    "Kestrel scans your cloud and code, ranks what is actually exploitable, and shows the exact change that fixes it.",
   primaryCta: { label: "Start free scan", href: "#" },
   secondaryCta: { label: "Book a demo", href: "#" },
-  command: "npx wardline scan --cloud",
+  command: "npx kestrel scan --cloud",
   note: "Free for 14 days. No credit card required.",
 } as const;
