@@ -79,6 +79,12 @@
   --highlight: #7a5d00;
   --warning: #b34700;
   --success: #157038;
+
+  /* Hero dot grid and cursor glow. */
+  --dot-grid: rgba(23, 23, 23, 0.1);
+  --dot-near: rgba(23, 23, 23, 0.4);
+  --dot-core: rgba(23, 23, 23, 0.62);
+  --dot-halo: rgba(255, 214, 0, 0.22);
   --radius: 0.5rem;
 }
 
@@ -110,6 +116,12 @@
   --highlight: #ffd600;
   --warning: #ff9a3d;
   --success: #4ade80;
+
+  /* Hero dot grid and cursor glow. */
+  --dot-grid: rgba(255, 255, 255, 0.09);
+  --dot-near: rgba(255, 214, 0, 0.5);
+  --dot-core: rgba(255, 214, 0, 0.8);
+  --dot-halo: rgba(255, 214, 0, 0.1);
 }
 
 @layer base {
