@@ -12,7 +12,12 @@ import { useEffect, useRef } from "react";
 const GRID_SIZE = 26;
 
 /** A dot of `size` px that fades out over `fade` more px. */
-const dots = (color: string, size: number, fade: number, halo = "transparent") =>
+const dots = (
+  color: string,
+  size: number,
+  fade: number,
+  halo = "transparent",
+) =>
   `radial-gradient(circle, ${color} ${size}px, ${halo} ${size + fade * 0.4}px, transparent ${size + fade}px)`;
 
 const layerBase = {
@@ -96,7 +101,12 @@ export function HeroBackground() {
             style={{
               ...layerBase,
               opacity: presence,
-              backgroundImage: dots("var(--dot-core)", 2, 2.6, "var(--dot-halo)"),
+              backgroundImage: dots(
+                "var(--dot-core)",
+                2,
+                2.6,
+                "var(--dot-halo)",
+              ),
               maskImage: coreMask,
               WebkitMaskImage: coreMask,
             }}

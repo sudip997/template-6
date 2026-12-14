@@ -87,9 +87,9 @@
   --dot-halo: rgba(255, 214, 0, 0.22); */
 
   --dot-grid: rgba(23, 23, 23, 0.2);
-  --dot-near: rgba(23, 23, 23, 0.2);
-  --dot-core: rgba(23, 23, 23, 0.3);
-  --dot-halo: rgba(255, 214, 0, 0.35);
+  --dot-near: rgba(116, 116, 90, 0.7);
+  --dot-core: rgba(116, 116, 90, 0.35);
+  /* --dot-halo: rgba(255, 214, 0, 0.35); */
   --radius: 0.5rem;
 }
 
@@ -128,10 +128,10 @@
   --dot-core: rgba(255, 214, 0, 0.8);
   --dot-halo: rgba(255, 214, 0, 0.1); */
 
-  --dot-grid: rgba(255, 255, 255, 0.19);
-  --dot-near: rgba(255, 214, 0, 0.15);
-  --dot-core: rgba(255, 214, 0, 0.25);
-  --dot-halo: rgba(255, 214, 0, 0.1);
+  --dot-grid: rgba(255, 255, 255, 0.15);
+  --dot-near: rgba(159, 149, 97, 0.5);
+  --dot-core: rgba(159, 149, 97, 0.25);
+  /* --dot-halo: rgba(255, 214, 0, 0.1); */
 }
 
 @layer base {
