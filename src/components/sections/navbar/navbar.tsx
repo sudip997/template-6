@@ -62,7 +62,7 @@ export function Navbar() {
           open
             ? "border-border bg-background"
             : scrolled
-              ? "border-border bg-background/80 backdrop-blur-sm"
+              ? "border-border bg-background/80 backdrop-blur-2xl"
               : "border-transparent",
         )}
       >
