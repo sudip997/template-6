@@ -4,6 +4,7 @@ import { features, featuresSection, type FeatureId } from "@/data/features";
 import { cn } from "@/lib/utils";
 import { FeatureCard } from "./feature-card";
 import { PreviewPlaceholder } from "./preview-placeholder";
+import { ThreatMonitoringPreview } from "./threat-monitoring/threat-monitoring-preview";
 
 /** Grid placement per card: 4+2, 2+4, 3+3 on desktop, two columns on tablet. */
 const layout: Record<FeatureId, string> = {
@@ -16,7 +17,9 @@ const layout: Record<FeatureId, string> = {
 };
 
 /** Cards with a finished preview. The rest show a placeholder until built. */
-const previews: Partial<Record<FeatureId, React.ReactNode>> = {};
+const previews: Partial<Record<FeatureId, React.ReactNode>> = {
+  "threat-monitoring": <ThreatMonitoringPreview />,
+};
 
 export function Features() {
   return (
