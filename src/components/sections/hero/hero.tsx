@@ -13,7 +13,7 @@ export function Hero() {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="relative isolate overflow-hidden border-b border-border"
+      className="relative isolate overflow-hidden"
     >
       <HeroBackground />
 

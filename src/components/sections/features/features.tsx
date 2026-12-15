@@ -23,11 +23,7 @@ const previews: Partial<Record<FeatureId, React.ReactNode>> = {
 
 export function Features() {
   return (
-    <section
-      id="features"
-      aria-labelledby="features-heading"
-      className="border-b border-border"
-    >
+    <section id="features" aria-labelledby="features-heading">
       <Container className="flex flex-col gap-12 py-20 sm:gap-14 sm:py-24 lg:py-28">
         <header className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
           <Reveal inView className="flex max-w-2xl flex-col gap-4">
