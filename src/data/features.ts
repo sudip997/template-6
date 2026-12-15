@@ -7,6 +7,7 @@ import {
   IconScan,
   type Icon,
 } from "@tabler/icons-react";
+import { siteConfig } from "@/config/site";
 
 /** All features section copy lives here so buyers can edit it in one place. */
 
@@ -16,8 +17,7 @@ export const featuresSection = {
     before: "One platform for code, cloud and",
     highlight: "runtime.",
   },
-  description:
-    "Kestrel watches your cloud, code and runtime in one place, so every finding arrives ranked and with the fix attached.",
+  description: `${siteConfig.name} watches your cloud, code and runtime in one place, so every finding arrives ranked and with the fix attached.`,
 } as const;
 
 /** Each id doubles as the anchor the navbar's Product menu links to. */
@@ -47,7 +47,7 @@ export const features = [
     title: "Threat monitoring",
     description:
       "Live detection across your whole stack. Every event is correlated and ranked before it reaches you.",
-    previewTitle: "kestrel / events",
+    previewTitle: `${siteConfig.name.toLowerCase()} / events`,
   },
   {
     id: "vulnerability-detection",

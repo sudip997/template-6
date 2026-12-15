@@ -1,3 +1,5 @@
+import { siteConfig } from "@/config/site";
+
 /** Sample data for the Threat monitoring card's live preview. Edit freely. */
 
 export type ThreatSeverity = "critical" | "high" | "medium" | "info";
@@ -130,7 +132,7 @@ const stream: StreamedThreatEvent[] = [
 ];
 
 export const threatData = {
-  title: "kestrel / events",
+  title: `${siteConfig.name.toLowerCase()} / events`,
   rateLabel: "Events / min",
   incidents: 3,
   /** How often a new event arrives while the card is live. */
