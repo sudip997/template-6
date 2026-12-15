@@ -17,7 +17,7 @@ export type Finding = {
 };
 
 export const consoleData = {
-  title: "kestrel / production",
+  title: "lockbyte / production",
   note: "sample data",
   baseScore: 68,
   assets: "1,284",

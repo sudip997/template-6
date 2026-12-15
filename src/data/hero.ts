@@ -6,9 +6,9 @@ export const hero = {
     highlight: "it finds you.",
   },
   description:
-    "Kestrel scans your cloud and code, ranks what is actually exploitable, and shows the exact change that fixes it.",
+    "Lockbyte scans your cloud and code, ranks what is actually exploitable, and shows the exact change that fixes it.",
   primaryCta: { label: "Start free scan", href: "#" },
   secondaryCta: { label: "Book a demo", href: "#" },
-  command: "npx kestrel scan --cloud",
+  command: "npx lockbyte scan --cloud",
   note: "Free for 14 days. No credit card required.",
 } as const;
