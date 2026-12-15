@@ -6,6 +6,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { hero } from "@/data/hero";
 import { cn } from "@/lib/utils";
 import { CopyCommand } from "./copy-command";
+import { SecurityConsole } from "./console/security-console";
 import { HeroBackground } from "./hero-background";
 
 export function Hero() {
@@ -16,7 +17,7 @@ export function Hero() {
     >
       <HeroBackground />
 
-      <Container className="flex flex-col items-center gap-7 py-24 text-center sm:py-28 lg:py-36">
+      <Container className="flex flex-col items-center gap-7 pt-24 text-center sm:pt-28 lg:pt-32">
         <Reveal>
           <div className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground sm:text-sm">
             <span
@@ -70,9 +71,18 @@ export function Hero() {
           </div>
         </Reveal>
 
-        <Reveal delay={0.32} className="flex max-w-full flex-col items-center gap-3">
+        <Reveal
+          delay={0.32}
+          className="flex max-w-full flex-col items-center gap-3"
+        >
           <CopyCommand command={hero.command} />
           <p className="text-xs text-muted-foreground">{hero.note}</p>
+        </Reveal>
+      </Container>
+
+      <Container className="pt-14 pb-20 lg:pb-28">
+        <Reveal delay={0.4} className="mx-auto max-w-6xl">
+          <SecurityConsole />
         </Reveal>
       </Container>
     </section>

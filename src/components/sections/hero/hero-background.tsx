@@ -84,35 +84,31 @@ export function HeroBackground() {
         }}
       />
 
-      {!reduceMotion && (
-        <>
-          <motion.div
-            className="absolute inset-0"
-            style={{
-              ...layerBase,
-              opacity: presence,
-              backgroundImage: dots("var(--dot-near)", 1.6, 1),
-              maskImage: nearMask,
-              WebkitMaskImage: nearMask,
-            }}
-          />
-          <motion.div
-            className="absolute inset-0"
-            style={{
-              ...layerBase,
-              opacity: presence,
-              backgroundImage: dots(
-                "var(--dot-core)",
-                2,
-                2.6,
-                "var(--dot-halo)",
-              ),
-              maskImage: coreMask,
-              WebkitMaskImage: coreMask,
-            }}
-          />
-        </>
-      )}
+      {/*
+        Always rendered so server and client markup match. With reduced motion
+        no pointer listeners are attached, so these layers stay invisible.
+      */}
+      <motion.div
+        className="absolute inset-0"
+        style={{
+          ...layerBase,
+          opacity: presence,
+          backgroundImage: dots("var(--dot-near)", 1.6, 1),
+          maskImage: nearMask,
+          WebkitMaskImage: nearMask,
+        }}
+      />
+      <motion.div
+        className="absolute inset-0"
+        style={{
+          ...layerBase,
+          opacity: presence,
+          backgroundImage: dots("var(--dot-core)", 2, 2.6, "var(--dot-halo)"),
+          maskImage: coreMask,
+          WebkitMaskImage: coreMask,
+        }}
+      />
+
 
       {/* Blends the grid into whatever section follows. */}
       <div className="absolute inset-x-0 bottom-0 h-32 bg-linear-to-b from-transparent to-background" />
