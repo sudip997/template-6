@@ -1,3 +1,4 @@
+import { Features } from "@/components/sections/features/features";
 import { Hero } from "@/components/sections/hero/hero";
 import { Navbar } from "@/components/sections/navbar/navbar";
 
@@ -8,6 +9,7 @@ export default function Home() {
       <Navbar />
       <main id="main" className="flex-1">
         <Hero />
+        <Features />
       </main>
     </>
   );
