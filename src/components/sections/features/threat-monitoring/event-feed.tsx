@@ -18,7 +18,7 @@ const status: Record<ThreatStatus, { label: string; className: string }> = {
  */
 export function EventFeed({ events }: { events: LiveEvent[] }) {
   return (
-    <div className="@container flex min-w-0 flex-col">
+    <div className="@container flex h-full min-w-0 flex-col">
       <ul aria-label="Recent security events" className="relative h-75 overflow-hidden">
         <AnimatePresence initial={false} mode="popLayout">
           {events.map((event) => {
@@ -61,7 +61,7 @@ export function EventFeed({ events }: { events: LiveEvent[] }) {
           })}
         </AnimatePresence>
       </ul>
-      <p className="flex items-center gap-2 px-3.5 py-2.5 text-[11.5px] text-muted-foreground">
+      <p className="mt-auto flex items-center gap-2 px-3.5 py-2.5 text-[11.5px] text-muted-foreground">
         <span
           aria-hidden="true"
           className="size-1.5 shrink-0 rounded-full bg-success"

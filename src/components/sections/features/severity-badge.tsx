@@ -1,7 +1,8 @@
 import type { ThreatSeverity } from "@/data/threat-monitoring";
 import { cn } from "@/lib/utils";
 
-const styles: Record<
+/** Shared by the severity pill and any other severity-colored element. */
+export const severityStyles: Record<
   ThreatSeverity,
   { short: string; full: string; className: string }
 > = {
@@ -31,7 +32,7 @@ export function SeverityBadge({
   severity: ThreatSeverity;
   className?: string;
 }) {
-  const style = styles[severity];
+  const style = severityStyles[severity];
 
   return (
     <span
