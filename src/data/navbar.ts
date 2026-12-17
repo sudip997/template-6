@@ -4,7 +4,7 @@ import {
   IconClipboardCheck,
   IconCloudLock,
   IconPlug,
-  IconScan,
+  IconShieldCheck,
   type Icon,
 } from "@tabler/icons-react";
 
@@ -39,10 +39,10 @@ export const productMenu = {
       icon: IconCloudLock,
     },
     {
-      title: "Automated scanning",
-      description: "Runs on a schedule and on every pull request.",
-      href: "#automated-scanning",
-      icon: IconScan,
+      title: "Security posture",
+      description: "One score and the weekly trend behind it.",
+      href: "#security-posture",
+      icon: IconShieldCheck,
     },
     {
       title: "Compliance",

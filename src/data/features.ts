@@ -4,7 +4,7 @@ import {
   IconClipboardCheck,
   IconCloudLock,
   IconPlug,
-  IconScan,
+  IconShieldCheck,
   type Icon,
 } from "@tabler/icons-react";
 import { siteConfig } from "@/config/site";
@@ -25,7 +25,7 @@ export type FeatureId =
   | "threat-monitoring"
   | "vulnerability-detection"
   | "cloud-security"
-  | "automated-scanning"
+  | "security-posture"
   | "compliance"
   | "integrations";
 
@@ -68,13 +68,13 @@ export const features = [
     previewTitle: "cloud.resources",
   },
   {
-    id: "automated-scanning",
-    icon: IconScan,
-    tag: "CI and nightly",
-    title: "Automated scanning",
+    id: "security-posture",
+    icon: IconShieldCheck,
+    tag: "Score · Trends · SLAs",
+    title: "Security posture",
     description:
-      "Runs on a schedule and on every pull request, with results in the review.",
-    previewTitle: "pull-request.checks",
+      "One score for your whole stack, with the trends behind it, so you can see whether risk is shrinking week over week.",
+    previewTitle: "posture.overview",
   },
   {
     id: "compliance",
