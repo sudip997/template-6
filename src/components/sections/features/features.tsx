@@ -2,6 +2,7 @@ import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/motion/reveal";
 import { features, featuresSection, type FeatureId } from "@/data/features";
 import { cn } from "@/lib/utils";
+import { CloudSecurityPreview } from "./cloud-security/cloud-security-preview";
 import { FeatureCard } from "./feature-card";
 import { PreviewPlaceholder } from "./preview-placeholder";
 import { ThreatMonitoringPreview } from "./threat-monitoring/threat-monitoring-preview";
@@ -21,6 +22,7 @@ const layout: Record<FeatureId, string> = {
 const previews: Partial<Record<FeatureId, React.ReactNode>> = {
   "threat-monitoring": <ThreatMonitoringPreview />,
   "vulnerability-detection": <VulnerabilityDetectionPreview />,
+  "cloud-security": <CloudSecurityPreview />,
 };
 
 export function Features() {

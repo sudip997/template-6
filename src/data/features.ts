@@ -65,7 +65,7 @@ export const features = [
     title: "Cloud security",
     description:
       "Catch risky settings across every account before they become incidents.",
-    previewTitle: "cloud.accounts",
+    previewTitle: "cloud.resources",
   },
   {
     id: "automated-scanning",
