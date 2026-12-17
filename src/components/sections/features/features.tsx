@@ -4,6 +4,7 @@ import { features, featuresSection, type FeatureId } from "@/data/features";
 import { cn } from "@/lib/utils";
 import { CloudSecurityPreview } from "./cloud-security/cloud-security-preview";
 import { FeatureCard } from "./feature-card";
+import { SecurityCliPreview } from "./security-cli/security-cli-preview";
 import { SecurityPosturePreview } from "./security-posture/security-posture-preview";
 import { PreviewPlaceholder } from "./preview-placeholder";
 import { ThreatMonitoringPreview } from "./threat-monitoring/threat-monitoring-preview";
@@ -15,7 +16,7 @@ const layout: Record<FeatureId, string> = {
   "vulnerability-detection": "lg:col-span-2",
   "cloud-security": "lg:col-span-2",
   "security-posture": "md:col-span-2 lg:col-span-4",
-  compliance: "lg:col-span-3",
+  "security-cli": "lg:col-span-3",
   integrations: "lg:col-span-3",
 };
 
@@ -25,6 +26,7 @@ const previews: Partial<Record<FeatureId, React.ReactNode>> = {
   "vulnerability-detection": <VulnerabilityDetectionPreview />,
   "cloud-security": <CloudSecurityPreview />,
   "security-posture": <SecurityPosturePreview />,
+  "security-cli": <SecurityCliPreview />,
 };
 
 export function Features() {

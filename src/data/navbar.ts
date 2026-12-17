@@ -1,10 +1,10 @@
 import {
   IconActivity,
   IconBug,
-  IconClipboardCheck,
   IconCloudLock,
   IconPlug,
   IconShieldCheck,
+  IconTerminal2,
   type Icon,
 } from "@tabler/icons-react";
 
@@ -45,10 +45,10 @@ export const productMenu = {
       icon: IconShieldCheck,
     },
     {
-      title: "Compliance",
-      description: "Continuous SOC 2, ISO 27001 and GDPR checks.",
-      href: "#compliance",
-      icon: IconClipboardCheck,
+      title: "Security CLI",
+      description: "Scan and fix from your terminal or CI.",
+      href: "#security-cli",
+      icon: IconTerminal2,
     },
     {
       title: "Integrations",

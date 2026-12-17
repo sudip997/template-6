@@ -1,10 +1,10 @@
 import {
   IconActivity,
   IconBug,
-  IconClipboardCheck,
   IconCloudLock,
   IconPlug,
   IconShieldCheck,
+  IconTerminal2,
   type Icon,
 } from "@tabler/icons-react";
 import { siteConfig } from "@/config/site";
@@ -26,7 +26,7 @@ export type FeatureId =
   | "vulnerability-detection"
   | "cloud-security"
   | "security-posture"
-  | "compliance"
+  | "security-cli"
   | "integrations";
 
 export type Feature = {
@@ -77,13 +77,13 @@ export const features = [
     previewTitle: "posture.overview",
   },
   {
-    id: "compliance",
-    icon: IconClipboardCheck,
-    tag: "SOC 2 · ISO 27001 · GDPR",
-    title: "Compliance",
+    id: "security-cli",
+    icon: IconTerminal2,
+    tag: "CLI · CI · API",
+    title: "Security CLI",
     description:
-      "Continuous control checks and audit-ready evidence, collected as you ship.",
-    previewTitle: "compliance.controls",
+      "Scan from your terminal or pipeline, and fix findings with one command.",
+    previewTitle: "zsh · ~/acme-api",
   },
   {
     id: "integrations",
