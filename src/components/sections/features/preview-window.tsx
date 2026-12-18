@@ -20,7 +20,7 @@ export function PreviewWindow({
   return (
     <div
       className={cn(
-        "flex min-w-0 flex-1 flex-col overflow-hidden rounded-lg border border-border bg-background text-left",
+        "flex min-w-0 flex-1 flex-col overflow-hidden rounded-lg border border-border bg-card text-left",
         className,
       )}
     >

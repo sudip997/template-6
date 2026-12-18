@@ -22,7 +22,7 @@ export function FeatureCard({
       id={feature.id}
       aria-labelledby={headingId}
       className={cn(
-        "flex w-full min-w-0 flex-col gap-5 rounded-xl border border-border bg-card p-5 text-card-foreground transition-colors hover:border-foreground/25 sm:p-6",
+        "flex w-full min-w-0 flex-col gap-5 rounded-xl border border-border bg-background p-5 text-card-foreground transition-colors hover:border-foreground/25 sm:p-6",
         className,
       )}
     >
