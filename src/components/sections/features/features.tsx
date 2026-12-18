@@ -6,6 +6,7 @@ import { CloudSecurityPreview } from "./cloud-security/cloud-security-preview";
 import { FeatureCard } from "./feature-card";
 import { SecurityCliPreview } from "./security-cli/security-cli-preview";
 import { SecurityPosturePreview } from "./security-posture/security-posture-preview";
+import { IntegrationsPreview } from "./integrations/integrations-preview";
 import { PreviewPlaceholder } from "./preview-placeholder";
 import { ThreatMonitoringPreview } from "./threat-monitoring/threat-monitoring-preview";
 import { VulnerabilityDetectionPreview } from "./vulnerability-detection/vulnerability-detection-preview";
@@ -27,6 +28,7 @@ const previews: Partial<Record<FeatureId, React.ReactNode>> = {
   "cloud-security": <CloudSecurityPreview />,
   "security-posture": <SecurityPosturePreview />,
   "security-cli": <SecurityCliPreview />,
+  integrations: <IntegrationsPreview />,
 };
 
 export function Features() {
