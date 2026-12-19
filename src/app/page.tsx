@@ -1,5 +1,6 @@
 import { Features } from "@/components/sections/features/features";
 import { Hero } from "@/components/sections/hero/hero";
+import { HowItWorks } from "@/components/sections/how-it-works/how-it-works";
 import { LogoCloud } from "@/components/sections/logo-cloud/logo-cloud";
 import { Navbar } from "@/components/sections/navbar/navbar";
 
@@ -12,6 +13,7 @@ export default function Home() {
         <Hero />
         <LogoCloud />
         <Features />
+        <HowItWorks />
       </main>
     </>
   );
