@@ -3,6 +3,7 @@ import { Hero } from "@/components/sections/hero/hero";
 import { HowItWorks } from "@/components/sections/how-it-works/how-it-works";
 import { LogoCloud } from "@/components/sections/logo-cloud/logo-cloud";
 import { Navbar } from "@/components/sections/navbar/navbar";
+import { Pricing } from "@/components/sections/pricing/pricing";
 
 export default function Home() {
   // Sections are added here one at a time.
@@ -14,6 +15,7 @@ export default function Home() {
         <LogoCloud />
         <Features />
         <HowItWorks />
+        <Pricing />
       </main>
     </>
   );
